@@ -1,0 +1,9 @@
+config.json
+pending.json
+ai_summaries.json
+state.json
+trump_push.log
+history/
+__pycache__/
+*.pyc
+.tmp*
